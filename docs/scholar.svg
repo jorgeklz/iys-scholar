@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 392" width="260" height="392" font-family="Arial, Helvetica, sans-serif">
+<rect width="260" height="392" fill="#fff"/>
+<text x="130" y="26" font-size="22" text-anchor="middle" fill="#222" ><tspan fill="#4285F4">G</tspan><tspan fill="#EA4335">o</tspan><tspan fill="#FBBC05">o</tspan><tspan fill="#4285F4">g</tspan><tspan fill="#34A853">l</tspan><tspan fill="#EA4335">e</tspan> <tspan fill="#777">Scholar</tspan></text>
+<text x="130" y="56" font-size="16" text-anchor="middle" fill="#1a0dab" font-weight="bold">Informática y Sistemas</text>
+<text x="172" y="90" font-size="13" text-anchor="end" fill="#222" >All</text>
+<text x="250" y="90" font-size="13" text-anchor="end" fill="#222" >Since 2021</text>
+<line x1="10" x2="250" y1="100" y2="100" stroke="#ddd"/>
+<text x="14" y="120" font-size="13" text-anchor="start" fill="#1a0dab" >Citations</text>
+<text x="172" y="120" font-size="13" text-anchor="end" fill="#222" >333</text>
+<text x="250" y="120" font-size="13" text-anchor="end" fill="#222" >282</text>
+<text x="14" y="142" font-size="13" text-anchor="start" fill="#1a0dab" >h-index</text>
+<text x="172" y="142" font-size="13" text-anchor="end" fill="#222" >9</text>
+<text x="250" y="142" font-size="13" text-anchor="end" fill="#222" >8</text>
+<text x="14" y="164" font-size="13" text-anchor="start" fill="#1a0dab" >i10-index</text>
+<text x="172" y="164" font-size="13" text-anchor="end" fill="#222" >6</text>
+<text x="250" y="164" font-size="13" text-anchor="end" fill="#222" >4</text>
+<line x1="10" x2="216" y1="336.0" y2="336.0" stroke="#eee"/>
+<text x="250" y="340.0" font-size="11" text-anchor="end" fill="#777" >0</text>
+<line x1="10" x2="216" y1="301.0" y2="301.0" stroke="#eee"/>
+<text x="250" y="305.0" font-size="11" text-anchor="end" fill="#777" >20</text>
+<line x1="10" x2="216" y1="266.0" y2="266.0" stroke="#eee"/>
+<text x="250" y="270.0" font-size="11" text-anchor="end" fill="#777" >40</text>
+<line x1="10" x2="216" y1="231.0" y2="231.0" stroke="#eee"/>
+<text x="250" y="235.0" font-size="11" text-anchor="end" fill="#777" >60</text>
+<line x1="10" x2="216" y1="196.0" y2="196.0" stroke="#eee"/>
+<text x="250" y="200.0" font-size="11" text-anchor="end" fill="#777" >80</text>
+<rect x="19.6" y="269.5" width="22" height="66.5" fill="#777"><title>2022: 38</title></rect>
+<text x="30.6" y="352" font-size="11" text-anchor="middle" fill="#777" >2022</text>
+<rect x="60.8" y="245.0" width="22" height="91.0" fill="#777"><title>2023: 52</title></rect>
+<text x="71.8" y="352" font-size="11" text-anchor="middle" fill="#777" >2023</text>
+<rect x="102.0" y="241.5" width="22" height="94.5" fill="#777"><title>2024: 54</title></rect>
+<text x="113.0" y="352" font-size="11" text-anchor="middle" fill="#777" >2024</text>
+<rect x="143.2" y="234.5" width="22" height="101.5" fill="#777"><title>2025: 58</title></rect>
+<text x="154.2" y="352" font-size="11" text-anchor="middle" fill="#777" >2025</text>
+<rect x="184.4" y="234.5" width="22" height="101.5" fill="#777"><title>2026: 58</title></rect>
+<text x="195.4" y="352" font-size="11" text-anchor="middle" fill="#777" >2026</text>
+<text x="130" y="380" font-size="11" text-anchor="middle" fill="#555" >Updated: December 30, 2026</text>
+</svg>
