@@ -13,3 +13,5 @@
 6. En OJS: Website > Plugins > Custom Block Manager, crear el bloque `google-scholar`, pegar `bloque_ojs.html` (modo código fuente) y activarlo en Appearance > Setup > Sidebar.
 
 Si una actualización falla, la web sigue mostrando la última gráfica y GitHub avisa por correo.
+
+`docs/widget.html` es la versión interactiva (lee `scholar.json`); el bloque de OJS la muestra en un `iframe`.

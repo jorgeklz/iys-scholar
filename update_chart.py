@@ -33,6 +33,7 @@ def parse_metrics(payload: dict) -> dict:
            for key, name in (("citations", "citations"), ("h_index", "h_index"), ("i10_index", "i10_index"))},
         # Years without citations may be missing from the graph
         "per_year": {y: graph.get(y, 0) for y in range(last - YEARS_SHOWN + 1, last + 1)},
+        "history": {y: graph.get(y, 0) for y in range(min(graph), last + 1)},
     }
 
 

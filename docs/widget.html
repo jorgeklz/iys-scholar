@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Google Scholar metrics of Informática y Sistemas</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, Helvetica, sans-serif; color: #1f2933; background: #fff; text-align: center; padding: 8px 4px 4px; overflow: hidden; }
+  .logo { font-size: 21px; color: #777; }
+  .tabs { display: flex; gap: 4px; background: #eaf1fa; border-radius: 999px; padding: 3px; margin: 8px 0; }
+  button { font: inherit; border: 0; background: none; cursor: pointer; color: inherit; -webkit-tap-highlight-color: transparent; }
+  .tabs button { flex: 1; min-height: 32px; border-radius: 999px; font-size: 12px; font-weight: bold; color: #26599b; transition: background .25s, color .25s; }
+  .tabs button[aria-pressed="true"] { background: #26599b; color: #fff; }
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+  .card { border: 1px solid #d5dbe1; border-radius: 10px; padding: 8px 2px; }
+  .card b { display: block; font-size: 22px; color: #1e4886; font-variant-numeric: tabular-nums; }
+  .card span { font-size: 11px; color: #52606d; }
+  h2 { font-size: 12px; color: #52606d; margin: 14px 0 2px; font-weight: normal; }
+  .readout { font-size: 13px; min-height: 18px; color: #1e4886; font-weight: bold; }
+  .chart { display: flex; align-items: flex-end; gap: 4px; height: 130px; border-bottom: 1px solid #d5dbe1; margin: 4px 0 0; }
+  .bar { flex: 1; height: 100%; display: flex; align-items: flex-end; justify-content: center; min-width: 0; }
+  .bar i { display: block; width: 100%; max-width: 30px; height: 0; border-radius: 5px 5px 0 0; background: #9db8da; transition: height .7s cubic-bezier(.2,.8,.2,1), background .2s; }
+  .bar.active i { background: #26599b; }
+  .years { display: flex; gap: 4px; }
+  .years span { flex: 1; min-width: 0; font-size: 10px; color: #777; padding-top: 3px; }
+  .more { margin-top: 6px; font-size: 12px; color: #26599b; text-decoration: underline; min-height: 28px; }
+  footer { font-size: 11px; color: #616e7c; line-height: 1.7; }
+  a { color: #26599b; }
+  :focus-visible { outline: 2px solid #4a9bdc; outline-offset: 1px; }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="logo" aria-label="Google Scholar"><span style="color:#4285F4">G</span><span style="color:#EA4335">o</span><span style="color:#FBBC05">o</span><span style="color:#4285F4">g</span><span style="color:#34A853">l</span><span style="color:#EA4335">e</span> Scholar</div>
+<div class="tabs" role="group" aria-label="Period">
+  <button type="button" data-period="0" aria-pressed="true">All time</button>
+  <button type="button" data-period="1" aria-pressed="false" id="since">Recent</button>
+</div>
+<div class="cards">
+  <div class="card"><b data-metric="citations">–</b><span>Citations</span></div>
+  <div class="card"><b data-metric="h_index">–</b><span>h-index</span></div>
+  <div class="card"><b data-metric="i10_index">–</b><span>i10-index</span></div>
+</div>
+<h2>Citations per year · tap a bar</h2>
+<div class="readout" id="readout" aria-live="polite"></div>
+<div class="chart" id="chart"></div>
+<div class="years" id="years"></div>
+<button type="button" class="more" id="more" hidden></button>
+<footer>
+  <span id="updated"></span><br>
+  <a href="https://scholar.google.com/citations?user=d8OEGt8AAAAJ&amp;hl=en" target="_blank" rel="noopener">View profile on Google Scholar ↗</a>
+</footer>
+<script>
+const $ = (id) => document.getElementById(id);
+let data, allYears = false;
+
+function countTo(node, target) {
+  const start = Number(node.textContent) || 0, t0 = performance.now();
+  const step = (now) => {
+    const k = Math.min((now - t0) / 600, 1);
+    node.textContent = Math.round(start + (target - start) * k);
+    if (k < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+  setTimeout(() => { node.textContent = target; }, 700); // frames do not run in background tabs
+}
+
+function showPeriod(period) {
+  document.querySelectorAll("[data-period]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.period == period));
+  document.querySelectorAll("[data-metric]").forEach((n) => countTo(n, data[n.dataset.metric][period]));
+}
+
+function select(bar) {
+  document.querySelectorAll(".bar").forEach((b) => b.classList.toggle("active", b === bar));
+  $("readout").textContent = bar.getAttribute("aria-label");
+}
+
+function drawChart() {
+  const history = Object.entries(data.history || data.per_year);
+  const shown = allYears ? history : history.slice(-5);
+  const max = Math.max(...shown.map(([, n]) => n), 1);
+  $("chart").replaceChildren(...shown.map(([year, n]) => {
+    const bar = document.createElement("button");
+    bar.type = "button";
+    bar.className = "bar";
+    bar.setAttribute("aria-label", `${year}: ${n} citations`);
+    bar.append(document.createElement("i"));
+    bar.addEventListener("click", () => select(bar));
+    bar.addEventListener("pointerenter", () => select(bar));
+    return bar;
+  }));
+  $("years").replaceChildren(...shown.map(([year]) => {
+    const label = document.createElement("span");
+    label.textContent = shown.length > 6 ? `’${year.slice(2)}` : year;
+    return label;
+  }));
+  const bars = [...$("chart").children];
+  void $("chart").offsetHeight; // lets the bars grow from zero
+  bars.forEach((bar, i) => { bar.firstChild.style.height = `${(100 * shown[i][1]) / max}%`; });
+  select(bars[bars.length - 1]);
+  $("more").hidden = history.length <= 5;
+  $("more").textContent = allYears ? "Show last 5 years" : `Show all ${history.length} years`;
+}
+
+document.querySelectorAll("[data-period]").forEach((b) => b.addEventListener("click", () => showPeriod(b.dataset.period)));
+$("more").addEventListener("click", () => { allYears = !allYears; drawChart(); });
+
+fetch("scholar.json", { cache: "no-cache" })
+  .then((r) => r.json())
+  .then((json) => {
+    data = json;
+    $("since").textContent = `Since ${data.since}`;
+    $("updated").textContent = "Updated: " + new Date(data.updated).toLocaleDateString("en-US", { dateStyle: "long", timeZone: "America/Guayaquil" });
+    showPeriod(0);
+    drawChart();
+  })
+  .catch(() => { $("readout").textContent = "Metrics are temporarily unavailable."; });
+</script>
+</body>
+</html>
