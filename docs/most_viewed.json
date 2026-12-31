@@ -5,31 +5,36 @@
       "title": "Artificial Intelligence for ADAS and Autonomous Vehicles: A Systematic Review",
       "authors": "Murillo Velez et al.",
       "url": "https://revistas.utm.edu.ec/index.php/Informaticaysistemas/article/view/8063",
-      "views": 158
+      "views": 158,
+      "year": 2026
     },
     {
       "title": "User-Based Design in Web Applications",
       "authors": "Lectong Anchundia et al.",
       "url": "https://revistas.utm.edu.ec/index.php/Informaticaysistemas/article/view/7535",
-      "views": 153
+      "views": 153,
+      "year": 2025
     },
     {
       "title": "Design of an Automated System for Configuring and Monitoring Network Devices Using Python and Ansible in Virtual Environments",
       "authors": "Sisalima Ulloa et al.",
       "url": "https://revistas.utm.edu.ec/index.php/Informaticaysistemas/article/view/8666",
-      "views": 130
+      "views": 130,
+      "year": 2026
     },
     {
       "title": "The Frontend. Adaptive Web Design and Responsive Web Design for Web Application Development",
       "authors": "Chavez Calderón et al.",
       "url": "https://revistas.utm.edu.ec/index.php/Informaticaysistemas/article/view/4625",
-      "views": 127
+      "views": 127,
+      "year": 2022
     },
     {
       "title": "Comparative Analysis of Convolutional Neural Networks Based on Transfer Learning for Foliar Disease Detection in Banana",
       "authors": "Briones-Mera et al.",
       "url": "https://revistas.utm.edu.ec/index.php/Informaticaysistemas/article/view/8543",
-      "views": 115
+      "views": 115,
+      "year": 2026
     }
   ]
 }
