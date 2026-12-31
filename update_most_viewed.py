@@ -58,7 +58,9 @@ def top_articles(items: list[dict]) -> list[dict]:
 def article_totals(items: list[dict]) -> dict[str, list[int]]:
     """All-time [abstract views, file downloads] of each article, keyed by article id."""
     totals = {item["publication"]["urlPublished"].rsplit("/", 1)[-1]:
-              [item["abstractViews"], item["galleyViews"]] for item in items}
+              [item["abstractViews"], item["galleyViews"]]
+              # records of withdrawn publications come without a public address
+              for item in items if item["publication"].get("urlPublished")}
     if not any(views for views, _ in totals.values()):
         raise ValueError("OJS returned no all-time views")
     return totals
