@@ -1,7 +1,7 @@
 name: Update most viewed articles
 on:
   schedule:
-    - cron: "23 */2 * * *"   # every 2 hours, because GitHub delays or skips scheduled runs
+    - cron: "23 * * * *"   # hourly, because GitHub delays or skips scheduled runs
   workflow_dispatch:
 permissions:
   contents: write
