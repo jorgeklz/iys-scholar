@@ -53,6 +53,11 @@ def top_articles(items: list[dict]) -> list[dict]:
              "views": item["abstractViews"]} for item in best]
 
 
+def publication_year(opener, url: str) -> int:
+    # The article page always states its publication date for Google Scholar
+    return int(re.search(r'name="citation_date" content="(\d{4})', open_url(opener, url)).group(1))
+
+
 def main() -> None:
     opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(CookieJar()))
     user, password = os.environ.get("OJS_USER"), os.environ.get("OJS_PASSWORD")
@@ -66,6 +71,8 @@ def main() -> None:
     # Any failure raises before writing, so the last good list stays online
     record = {"period": period_label(start, end),
               "articles": top_articles(fetch_stats(opener, start, end))}
+    for article in record["articles"]:
+        article["year"] = publication_year(opener, article["url"])
     OUTPUT.write_text(json.dumps(record, indent=2, ensure_ascii=False), encoding="utf-8")
     print(record["period"], len(record["articles"]))
 
