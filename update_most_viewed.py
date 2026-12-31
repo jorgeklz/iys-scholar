@@ -10,6 +10,8 @@ from urllib.parse import urlencode
 
 BASE = "https://revistas.utm.edu.ec/index.php/Informaticaysistemas"
 OUTPUT = Path(__file__).parent / "docs" / "most_viewed.json"
+TOTALS_OUTPUT = OUTPUT.with_name("article_stats.json")
+STATS_START = date(2001, 1, 1)  # earliest date the OJS statistics API accepts
 ECUADOR = timezone(timedelta(hours=-5))
 DAYS, TOP, PAGE = 30, 5, 100
 
@@ -53,6 +55,15 @@ def top_articles(items: list[dict]) -> list[dict]:
              "views": item["abstractViews"]} for item in best]
 
 
+def article_totals(items: list[dict]) -> dict[str, list[int]]:
+    """All-time [abstract views, file downloads] of each article, keyed by article id."""
+    totals = {item["publication"]["urlPublished"].rsplit("/", 1)[-1]:
+              [item["abstractViews"], item["galleyViews"]] for item in items}
+    if not any(views for views, _ in totals.values()):
+        raise ValueError("OJS returned no all-time views")
+    return totals
+
+
 def publication_year(opener, url: str) -> int:
     # The article page always states its publication date for Google Scholar
     return int(re.search(r'name="citation_date" content="(\d{4})', open_url(opener, url)).group(1))
@@ -73,7 +84,10 @@ def main() -> None:
               "articles": top_articles(fetch_stats(opener, start, end))}
     for article in record["articles"]:
         article["year"] = publication_year(opener, article["url"])
+    totals = {"updated": f"{end.day} {end:%B %Y}",
+              "articles": article_totals(fetch_stats(opener, STATS_START, end))}
     OUTPUT.write_text(json.dumps(record, indent=2, ensure_ascii=False), encoding="utf-8")
+    TOTALS_OUTPUT.write_text(json.dumps(totals, separators=(",", ":")), encoding="utf-8")
     print(record["period"], len(record["articles"]))
 
 
