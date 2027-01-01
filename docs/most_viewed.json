@@ -1,40 +1,40 @@
 {
-  "period": "Abstract views, 1 December – 30 December 2026.",
+  "period": "Abstract views, 2 December – 31 December 2026.",
   "articles": [
     {
       "title": "Artificial Intelligence for ADAS and Autonomous Vehicles: A Systematic Review",
       "authors": "Murillo Velez et al.",
       "url": "https://revistas.utm.edu.ec/index.php/Informaticaysistemas/article/view/8063",
-      "views": 154,
+      "views": 149,
       "year": 2026
     },
     {
       "title": "User-Based Design in Web Applications",
       "authors": "Lectong Anchundia et al.",
       "url": "https://revistas.utm.edu.ec/index.php/Informaticaysistemas/article/view/7535",
-      "views": 140,
+      "views": 136,
       "year": 2025
     },
     {
       "title": "Design of an Automated System for Configuring and Monitoring Network Devices Using Python and Ansible in Virtual Environments",
       "authors": "Sisalima Ulloa et al.",
       "url": "https://revistas.utm.edu.ec/index.php/Informaticaysistemas/article/view/8666",
-      "views": 139,
+      "views": 136,
       "year": 2026
     },
     {
       "title": "Comparative Analysis of Convolutional Neural Networks Based on Transfer Learning for Foliar Disease Detection in Banana",
       "authors": "Briones-Mera et al.",
       "url": "https://revistas.utm.edu.ec/index.php/Informaticaysistemas/article/view/8543",
-      "views": 126,
+      "views": 123,
       "year": 2026
     },
     {
-      "title": "The Frontend. Adaptive Web Design and Responsive Web Design for Web Application Development",
-      "authors": "Chavez Calderón et al.",
-      "url": "https://revistas.utm.edu.ec/index.php/Informaticaysistemas/article/view/4625",
-      "views": 122,
-      "year": 2022
+      "title": "Development of a digital educational library integrating conversational and generative artificial intelligence to foster enjoyment in early pre-reading education",
+      "authors": "Rosales Espinoza et al.",
+      "url": "https://revistas.utm.edu.ec/index.php/Informaticaysistemas/article/view/8474",
+      "views": 118,
+      "year": 2026
     }
   ]
 }
