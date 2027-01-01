@@ -14,6 +14,8 @@ from update_most_viewed import BASE, ECUADOR, open_url, sign_in
 OUTPUT = Path(__file__).parent / "docs" / "statistics.json"
 FIRST_YEAR, YEARS_SHOWN = 2024, 4
 NONE = "—"
+# The Reviewers page lists the last three years only; older totals stay as last published
+EARLIER_REVIEWERS = {2024: ["13", "46%"]}
 
 
 def half_up(value: float) -> str:
@@ -72,12 +74,14 @@ def reviewers_by_year(opener) -> dict[int, list[str]]:
     return {int(year): [total, share] for year, total, share in found}
 
 
-def build_tables(opener) -> list[list[list[str]]]:
+def build_tables(opener, previous: list) -> list[list[list[str]]]:
     today = datetime.now(ECUADOR).date()
     years = range(today.year, max(FIRST_YEAR, today.year - YEARS_SHOWN + 1) - 1, -1)
     # The article page script holds {id: [received, accepted]}
     accepted = json.loads(re.search(r"var dates = (\{.*?\});", open_url(opener, f"{BASE}/about")).group(1))
-    issues, reviewers = issues_by_year(opener), reviewers_by_year(opener)
+    issues = issues_by_year(opener)
+    saved = {int(row[0]): row[1:] for row in previous[3] if row[1] != "0"} if previous else {}
+    reviewers = {**EARLIER_REVIEWERS, **saved, **reviewers_by_year(opener)}
     activity, times, published, peers = [], [], [], []
     for year in years:
         stats = editorial_stats(opener, year, today - timedelta(days=1))
@@ -100,8 +104,8 @@ def main() -> None:
     opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(CookieJar()))
     sign_in(opener, os.environ["OJS_USER"], os.environ["OJS_PASSWORD"])
     # Any failure raises before writing, so the last good figures stay online
-    tables = build_tables(opener)
     previous = json.loads(OUTPUT.read_text(encoding="utf-8")) if OUTPUT.exists() else {}
+    tables = build_tables(opener, previous.get("tables", []))
     for row in tables:
         print(row)
     if previous.get("tables") == tables:
