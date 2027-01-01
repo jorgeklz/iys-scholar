@@ -2,6 +2,8 @@
 import html
 import json
 import os
+import re
+import unicodedata
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -14,10 +16,10 @@ ECUADOR = timezone(timedelta(hours=-5))
 YEARS_SHOWN = 5
 
 
-def fetch_author() -> dict:
+def fetch_author(start: int = 0) -> dict:
     # Google Scholar has no API and challenges automated requests, so the data comes through SerpApi
     query = urlencode({"engine": "google_scholar_author", "author_id": SCHOLAR_ID,
-                       "hl": "en", "api_key": os.environ["SERPAPI_KEY"]})
+                       "hl": "en", "num": 100, "start": start, "api_key": os.environ["SERPAPI_KEY"]})
     with urllib.request.urlopen(f"https://serpapi.com/search.json?{query}", timeout=60) as response:
         return json.load(response)
 
@@ -35,6 +37,27 @@ def parse_metrics(payload: dict) -> dict:
         "per_year": {y: graph.get(y, 0) for y in range(last - YEARS_SHOWN + 1, last + 1)},
         "history": {y: graph.get(y, 0) for y in range(min(graph), last + 1)},
     }
+
+
+def title_key(title: str) -> str:
+    # The journal website builds the same key from the article title
+    return re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", title).lower())
+
+
+def article_citations(first_page: dict) -> dict:
+    """Citations of every article in the journal profile (one search per 100 articles)."""
+    articles, page, start = {}, first_page, 0
+    while True:
+        for item in page.get("articles", []):
+            cited = item.get("cited_by") or {}
+            entry = {"count": cited.get("value") or 0, "url": cited.get("link") or item.get("link")}
+            key = title_key(item["title"])
+            if key not in articles or entry["count"] > articles[key]["count"]:
+                articles[key] = entry
+        if len(page.get("articles", [])) < 100:
+            return articles
+        start += 100
+        page = fetch_author(start)
 
 
 def nice_step(maximum: int, ticks: int = 4) -> int:
@@ -90,13 +113,18 @@ def render_svg(data: dict, updated: datetime) -> str:
 
 def main() -> None:
     # Any failure raises before writing, so the last good chart stays online
-    data = parse_metrics(fetch_author())
+    payload = fetch_author()
+    data = parse_metrics(payload)
+    articles = article_citations(payload)
     updated = datetime.now(ECUADOR)
     DOCS.mkdir(exist_ok=True)
     (DOCS / "scholar.svg").write_text(render_svg(data, updated), encoding="utf-8")
     record = {"updated": updated.isoformat(timespec="seconds"), **data}
     (DOCS / "scholar.json").write_text(json.dumps(record, indent=2), encoding="utf-8")
+    (DOCS / "citations.json").write_text(
+        json.dumps({"updated": record["updated"], "articles": articles}, indent=1), encoding="utf-8")
     print(record)
+    print(f"{len(articles)} articles with citation counts")
 
 
 if __name__ == "__main__":
