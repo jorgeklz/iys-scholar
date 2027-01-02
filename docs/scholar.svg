@@ -6,13 +6,13 @@
 <text x="250" y="90" font-size="13" text-anchor="end" fill="#222" >Since 2022</text>
 <line x1="10" x2="250" y1="100" y2="100" stroke="#ddd"/>
 <text x="14" y="120" font-size="13" text-anchor="start" fill="#1a0dab" >Citations</text>
-<text x="172" y="120" font-size="13" text-anchor="end" fill="#222" >331</text>
-<text x="250" y="120" font-size="13" text-anchor="end" fill="#222" >280</text>
+<text x="172" y="120" font-size="13" text-anchor="end" fill="#222" >338</text>
+<text x="250" y="120" font-size="13" text-anchor="end" fill="#222" >272</text>
 <text x="14" y="142" font-size="13" text-anchor="start" fill="#1a0dab" >h-index</text>
 <text x="172" y="142" font-size="13" text-anchor="end" fill="#222" >9</text>
 <text x="250" y="142" font-size="13" text-anchor="end" fill="#222" >8</text>
 <text x="14" y="164" font-size="13" text-anchor="start" fill="#1a0dab" >i10-index</text>
-<text x="172" y="164" font-size="13" text-anchor="end" fill="#222" >6</text>
+<text x="172" y="164" font-size="13" text-anchor="end" fill="#222" >7</text>
 <text x="250" y="164" font-size="13" text-anchor="end" fill="#222" >4</text>
 <line x1="10" x2="216" y1="336.0" y2="336.0" stroke="#eee"/>
 <text x="250" y="340.0" font-size="11" text-anchor="end" fill="#777" >0</text>
@@ -26,13 +26,13 @@
 <text x="250" y="200.0" font-size="11" text-anchor="end" fill="#777" >80</text>
 <rect x="19.6" y="269.5" width="22" height="66.5" fill="#777"><title>2022: 38</title></rect>
 <text x="30.6" y="352" font-size="11" text-anchor="middle" fill="#777" >2022</text>
-<rect x="60.8" y="246.8" width="22" height="89.2" fill="#777"><title>2023: 51</title></rect>
+<rect x="60.8" y="241.5" width="22" height="94.5" fill="#777"><title>2023: 54</title></rect>
 <text x="71.8" y="352" font-size="11" text-anchor="middle" fill="#777" >2023</text>
-<rect x="102.0" y="245.0" width="22" height="91.0" fill="#777"><title>2024: 52</title></rect>
+<rect x="102.0" y="241.5" width="22" height="94.5" fill="#777"><title>2024: 54</title></rect>
 <text x="113.0" y="352" font-size="11" text-anchor="middle" fill="#777" >2024</text>
-<rect x="143.2" y="234.5" width="22" height="101.5" fill="#777"><title>2025: 58</title></rect>
+<rect x="143.2" y="231.0" width="22" height="105.0" fill="#777"><title>2025: 60</title></rect>
 <text x="154.2" y="352" font-size="11" text-anchor="middle" fill="#777" >2025</text>
-<rect x="184.4" y="232.8" width="22" height="103.2" fill="#777"><title>2026: 59</title></rect>
+<rect x="184.4" y="231.0" width="22" height="105.0" fill="#777"><title>2026: 60</title></rect>
 <text x="195.4" y="352" font-size="11" text-anchor="middle" fill="#777" >2026</text>
-<text x="130" y="380" font-size="11" text-anchor="middle" fill="#555" >Updated: January 1, 2027</text>
+<text x="130" y="380" font-size="11" text-anchor="middle" fill="#555" >Updated: January 2, 2027</text>
 </svg>

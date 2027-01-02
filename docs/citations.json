@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:57:50-05:00",
+ "updated": "2027-01-02T12:36:59-05:00",
  "articles": {
   "analisiscomparativodemetodologiasyherramientastecnologicasparaprocesosdebusinessintelligenceorientadoalatomadedecisiones": {
    "count": 33,
@@ -10,7 +10,7 @@
    "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1506774960076754595"
   },
   "sistemadetelemedicinaudcunnuevoparadigmaenlaatencionmedicacolombianaparaelsurdebolivar": {
-   "count": 20,
+   "count": 21,
    "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10124183999597821559"
   },
   "ticsyludicascomoestrategiasdidacticasparamejorarlosaprendizajesdematematicaseneducacionbasica": {
@@ -25,6 +25,10 @@
    "count": 10,
    "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9683331496522218076"
   },
+  "propuestadesistemainformaticoparalaevaluacionyacreditaciondecarrerasuniversitariasmodulopertinenciaeimpactosocial": {
+   "count": 10,
+   "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15070738926117308075"
+  },
   "analisisyevaluacionderiesgosaplicadosalaseguridaddelainformacionbajolanormaiso": {
    "count": 9,
    "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3790426919943382667"
@@ -32,10 +36,6 @@
   "mecanismosdeciberseguridadbasadosenhoneypots": {
    "count": 9,
    "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14062374321754624647"
-  },
-  "propuestadesistemainformaticoparalaevaluacionyacreditaciondecarrerasuniversitariasmodulopertinenciaeimpactosocial": {
-   "count": 9,
-   "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15070738926117308075"
   },
   "gobiernodetiimplementacionenelecuador": {
    "count": 9,
@@ -69,6 +69,10 @@
    "count": 5,
    "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1280631494851124391,4141442444809665845,13576696791407970069"
   },
+  "analisisdelosderechosalaintimidadyprivacidadsobrelosdatospersonalesenlalegislacionecuatoriana": {
+   "count": 5,
+   "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11988733525446949890,878106781404985917"
+  },
   "neutralidadderedanalisisteoricoysusrelacionesconlasempresasinternacionales": {
    "count": 5,
    "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3851509181855178152"
@@ -85,13 +89,13 @@
    "count": 4,
    "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7904067296542690836"
   },
-  "analisisdelosderechosalaintimidadyprivacidadsobrelosdatospersonalesenlalegislacionecuatoriana": {
-   "count": 4,
-   "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11988733525446949890"
-  },
   "desarrollodeunaaplicacionmovilparaelmonitoreodelafenometriavegetativadelmaizamarilloenlasierracentralecuatoriana": {
    "count": 4,
    "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=18156926782900195340"
+  },
+  "nuevastendenciadocsisenecuador": {
+   "count": 4,
+   "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15186275505589820725"
   },
   "aprendizajeinvertidoenlamateriadeemprendimientoygestionatravesdelautilizaciondelastecnologias": {
    "count": 4,
@@ -133,6 +137,10 @@
    "count": 3,
    "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6848822267249497686,10474146904392108801"
   },
+  "disenoyusabilidadenunaappderealidadaumentadaraparaladifusiondepiezasceramicasdeculturapuruha": {
+   "count": 3,
+   "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1669604255834992230,12291546793406117887"
+  },
   "evaluaciondelrendimientodeunaredipv6utilizandoipsecenmodotunel": {
    "count": 3,
    "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11615820851071573200,16868242817744150281"
@@ -157,6 +165,10 @@
    "count": 3,
    "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10561085715482080589"
   },
+  "analisisdecomentariosyrevisionesdeusuariousandoredesneuronalesrecurrentesyprocesamientodelenguajesnaturales": {
+   "count": 3,
+   "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13613164178939526601"
+  },
   "elaprendizajeinteligenteenlaprogramacionunarevisionsistematicadelaliteratura": {
    "count": 2,
    "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5990986623819385143"
@@ -177,14 +189,6 @@
    "count": 2,
    "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10751803092110352831,4568585743555145918"
   },
-  "buenaspracticasdeseguridadparalaimplementaciondeinteligenciaartificialenentornosdecomputacionenlanube": {
-   "count": 2,
-   "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5640502838055516832,2708019613377828179"
-  },
-  "disenoyusabilidadenunaappderealidadaumentadaraparaladifusiondepiezasceramicasdeculturapuruha": {
-   "count": 2,
-   "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1669604255834992230,12291546793406117887"
-  },
   "visionesdelfuturourbanoelparadigmateoricodelassmartcities": {
    "count": 2,
    "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11541733135453842124,7377567033240414285"
@@ -197,9 +201,9 @@
    "count": 2,
    "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5108077852437637651,11418988661151897835"
   },
-  "nuevastendenciadocsisenecuador": {
+  "labrechadigitalenlasinstitucioneseducativasfiscalesdemantasituacionactualnecesidadesydesafios": {
    "count": 2,
-   "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15186275505589820725"
+   "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10715062853511448954"
   },
   "analisisdelaalimentacionenregionesdelecuadormediantebigdata": {
    "count": 2,
@@ -212,10 +216,6 @@
   "sistemamultimodalquepermitamonitorearycontrolarlarecolecciondedesechossolidosentiemporealparasmartcities": {
    "count": 2,
    "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=775078180517252950"
-  },
-  "analisisdecomentariosyrevisionesdeusuariousandoredesneuronalesrecurrentesyprocesamientodelenguajesnaturales": {
-   "count": 2,
-   "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13613164178939526601"
   },
   "telefoniavoipcomoherramientadeapoyoalatomadedecisionesenelentornoempresarial": {
    "count": 2,
@@ -233,6 +233,10 @@
    "count": 1,
    "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=448448914139332606"
   },
+  "roboticaeducativacomoestrategiadeaprendizajeydesarrollodelapersonalidadenninosconautismo": {
+   "count": 1,
+   "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11154961339766028068"
+  },
   "mejorespracticasenlaimplementaciondeledgecomputingunenfoquebasadoencasosdeexito": {
    "count": 1,
    "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1947591307217129688,14737763474738318878"
@@ -248,10 +252,6 @@
   "topicidentificationfromnewsbloginspanishlanguage": {
    "count": 1,
    "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7628008061825365509"
-  },
-  "labrechadigitalenlasinstitucioneseducativasfiscalesdemantasituacionactualnecesidadesydesafios": {
-   "count": 1,
-   "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10715062853511448954"
   },
   "lostelefonosinteligentesenlafisicaexperimental": {
    "count": 1,
@@ -365,6 +365,10 @@
    "count": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=d8OEGt8AAAAJ&pagesize=100&citation_for_view=d8OEGt8AAAAJ:SdhP9T11ey4C"
   },
+  "buenaspracticasdeseguridadparalaimplementaciondeinteligenciaartificialenentornosdecomputacionenlanube": {
+   "count": 0,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=d8OEGt8AAAAJ&pagesize=100&citation_for_view=d8OEGt8AAAAJ:PELIpwtuRlgC"
+  },
   "revisionsobreelusodelarealidadaumentadaendispositivosmovilesenelambitoeducativo": {
    "count": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=d8OEGt8AAAAJ&pagesize=100&citation_for_view=d8OEGt8AAAAJ:Y5dfb0dijaUC"
@@ -376,10 +380,6 @@
   "especificacionderequisitosdeinteligenciaartificialeneldesarrollodeproductosdesoftware": {
    "count": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=d8OEGt8AAAAJ&pagesize=100&citation_for_view=d8OEGt8AAAAJ:zA6iFVUQeVQC"
-  },
-  "roboticaeducativacomoestrategiadeaprendizajeydesarrollodelapersonalidadenninosconautismo": {
-   "count": 0,
-   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=d8OEGt8AAAAJ&pagesize=100&citation_for_view=d8OEGt8AAAAJ:ZHo1McVdvXMC"
   },
   "asistentesdigitalesenlaexperienciadelpatrimonioculturalbeaconsenelmuseonavaldemadrid": {
    "count": 0,
